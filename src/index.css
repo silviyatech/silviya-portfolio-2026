@@ -1,0 +1,205 @@
+
+@import "tailwindcss";
+
+:root {
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  color: #35251f;
+  background: #fff8f2;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+button,
+a {
+  font: inherit;
+}
+
+a {
+  text-decoration: none;
+}
+
+::selection {
+  background: #de9b7f;
+  color: #35251f;
+}
+
+/* Floating technology badges */
+.tech-float {
+  animation-duration: 5s;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+  will-change: transform;
+}
+
+.float-one {
+  animation-name: float-one;
+}
+
+.float-two {
+  animation-name: float-two;
+  animation-delay: 0.8s;
+}
+
+.float-three {
+  animation-name: float-three;
+  animation-delay: 1.4s;
+}
+
+.float-four {
+  animation-name: float-four;
+  animation-delay: 0.5s;
+}
+
+/* Profile card gentle floating motion */
+.profile-card {
+  animation: profile-hover 6s ease-in-out infinite;
+  transform-style: preserve-3d;
+}
+
+/* Decorative sparkle animations */
+.sparkle-float {
+  animation: sparkle-hover 4s ease-in-out infinite;
+}
+
+.sparkle-float-delay {
+  animation: sparkle-hover 4.5s ease-in-out infinite;
+  animation-delay: 1s;
+}
+
+/* Keyframes */
+@keyframes float-one {
+  0%, 100% {
+    transform: translateY(0) rotate(-5deg);
+  }
+  50% {
+    transform: translateY(-13px) rotate(2deg);
+  }
+}
+
+@keyframes float-two {
+  0%, 100% {
+    transform: translateY(0) rotate(4deg);
+  }
+  50% {
+    transform: translateY(12px) rotate(-3deg);
+  }
+}
+
+@keyframes float-three {
+  0%, 100% {
+    transform: translateY(0) rotate(3deg);
+  }
+  50% {
+    transform: translateY(-11px) rotate(-4deg);
+  }
+}
+
+@keyframes float-four {
+  0%, 100% {
+    transform: translateY(0) rotate(-3deg);
+  }
+  50% {
+    transform: translateY(10px) rotate(4deg);
+  }
+}
+
+@keyframes profile-hover {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes sparkle-hover {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-9px) rotate(12deg);
+  }
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Keep floating badges inside smaller screens */
+@media (max-width: 420px) {
+  .tech-float > div {
+    padding: 9px 12px;
+  }
+
+  .tech-float span {
+    font-size: 12px;
+  }
+}
+
+
+/* Premium Portfolio Microinteractions */
+
+html {
+  scroll-behavior: smooth;
+}
+
+.project-card,
+.skill-card {
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.project-card:hover,
+.skill-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(113, 62, 48, 0.13);
+}
+
+button,
+a {
+  transition:
+    color 0.25s ease,
+    background-color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+button:active,
+a:active {
+  transform: scale(0.97);
+}
+
+::selection {
+  background: #c66b4e;
+  color: #fff8f2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
